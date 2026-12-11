@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account Portal</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <!-- Auth Card: Login & Create Account -->
+      <section id="auth-view" class="card" aria-live="polite">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">AP</div>
+          <div>
+            <h1 id="auth-title">Welcome Back</h1>
+            <p id="auth-subtitle" class="subtitle">
+              Sign in with your username and password
+            </p>
+          </div>
+        </div>
+
+        <div id="status-banner" class="banner hidden" role="alert"></div>
+
+        <!-- Login Form -->
+        <form id="login-form" class="form" novalidate>
+          <label class="field">
+            <span>Username</span>
+            <input
+              id="login-username"
+              name="username"
+              type="text"
+              autocomplete="username"
+              placeholder="Enter username"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input
+              id="login-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter password"
+              required
+            />
+          </label>
+
+          <button type="submit" class="btn btn-primary">Log In</button>
+
+          <div class="divider"><span>or</span></div>
+
+          <button
+            type="button"
+            id="show-register-btn"
+            class="btn btn-secondary"
+          >
+            Create Account
+          </button>
+
+          <p class="hint">
+            Default admin login: <code>admin</code> / <code>admin123</code>
+          </p>
+        </form>
+
+        <!-- Create Account Form -->
+        <form id="register-form" class="form hidden" novalidate>
+          <label class="field">
+            <span>Choose Username</span>
+            <input
+              id="register-username"
+              name="username"
+              type="text"
+              autocomplete="username"
+              placeholder="e.g. alice"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span>Choose Password</span>
+            <input
+              id="register-password"
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              placeholder="At least 4 characters"
+              required
+            />
+          </label>
+
+          <button type="submit" class="btn btn-primary">Create Account</button>
+
+          <button
+            type="button"
+            id="show-login-btn"
+            class="btn btn-ghost"
+          >
+            Back to Login
+          </button>
+        </form>
+      </section>
+
+      <!-- Admin Dashboard View -->
+      <section id="admin-view" class="card card-wide hidden" aria-live="polite">
+        <header class="dash-header">
+          <div>
+            <span class="role-pill role-admin">Admin</span>
+            <h1 class="greeting">hello admin</h1>
+            <p class="subtitle">
+              Signed in as <strong id="admin-username-label"></strong>
+            </p>
+          </div>
+          <button id="admin-logout-btn" class="btn btn-secondary btn-sm">
+            Log Out
+          </button>
+        </header>
+
+        <div class="users-section">
+          <div class="users-header">
+            <h2>All Users</h2>
+            <span id="users-count" class="count-badge">0</span>
+          </div>
+          <div class="table-wrap">
+            <table class="users-table">
+              <thead>
+                <tr>
+                  <th>Username</th>
+                  <th>Role</th>
+                  <th>Created</th>
+                </tr>
+              </thead>
+              <tbody id="users-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- User Dashboard View -->
+      <section id="user-view" class="card hidden" aria-live="polite">
+        <header class="dash-header">
+          <div>
+            <span class="role-pill role-user">User</span>
+            <h1 class="greeting">hello user</h1>
+            <p class="subtitle">
+              Signed in as <strong id="user-username-label"></strong>
+            </p>
+          </div>
+          <button id="user-logout-btn" class="btn btn-secondary btn-sm">
+            Log Out
+          </button>
+        </header>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

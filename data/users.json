@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cb3cfbd5-b742-4784-bc3a-0c01be23b961",
+    "username": "admin",
+    "role": "admin",
+    "salt": "74bc17dc0ab6cb109739bca6a7ab266f",
+    "hash": "bcaefa2bd22672ab9939b98e983698ef0863954442e4d4422c3ed18b0452966fa3b2be4a2fddc9a8e9c112fcd8c4bfa7920f473857430555e1a8ea4df3081ed1",
+    "createdAt": "2026-12-11T13:07:40.265Z"
+  },
+  {
+    "id": "8927f618-0f20-41c9-a25d-1121507722f9",
+    "username": "maxxx",
+    "role": "user",
+    "salt": "c796001da819df3050b79d98d2ea86ec",
+    "hash": "2d0336c6405178347c6322900b1cd6563fadb82ccfcfabb45ed075d90e0a79ac732dca29a25fda6b8a5910181712e34a2b23801b5c4ba359b7a1a9daa7139e4b",
+    "createdAt": "2026-12-11T13:12:43.861Z"
+  }
+]
